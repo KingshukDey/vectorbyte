@@ -1,0 +1,271 @@
+{
+  "lastUpdated": "2026-08-01T07:53:41.363000Z",
+  "items": [
+    {
+      "id": "blog-openai-1",
+      "title": "Introducing OpenAI o3 & Next-Gen Reasoning Models for Complex Problem Solving",
+      "source": "OpenAI Blog",
+      "sourceType": "top-blog",
+      "category": "GenAI & LLMs",
+      "impact": "Breakthrough",
+      "url": "https://openai.com/index/news",
+      "publishedAt": "2026-08-01T07:53:40.843291Z",
+      "readTime": "6 min read",
+      "author": "OpenAI Research Team",
+      "excerpt": "OpenAI unveils its newest frontier reasoning paradigm capable of step-by-step verification, breaking benchmarking records across coding, mathematics, and multi-agent coordination.",
+      "takeaways": [
+        "Demonstrates state-of-the-art benchmark performance in competitive programming and advanced calculus.",
+        "Introduces dynamic inference-time compute scaling to allocate more thinking time for hard queries.",
+        "Enhanced safety guardrails preventing prompt injection and unaligned tool usage."
+      ],
+      "difficulty": "Advanced"
+    },
+    {
+      "id": "blog-deepmind-1",
+      "title": "AlphaFold 3 & Beyond: Mapping Biomolecular Interactions with Diffusion Networks",
+      "source": "Google DeepMind",
+      "sourceType": "top-blog",
+      "category": "Research",
+      "impact": "High Impact",
+      "url": "https://deepmind.google/discover/blog/",
+      "publishedAt": "2026-08-01T07:53:40.843325Z",
+      "readTime": "8 min read",
+      "author": "Demis Hassabis & DeepMind Life Sciences",
+      "excerpt": "How joint diffusion architecture models enable unified prediction of protein-ligand, nucleic acid, and antibody structural complexes with sub-angstrom precision.",
+      "takeaways": [
+        "Unified architecture replacing task-specific sub-networks with continuous diffusion processes.",
+        "Accelerates drug discovery pipelines by 10x for targeted oncology therapeutics.",
+        "Open access web server available for non-commercial academic researchers globally."
+      ],
+      "difficulty": "Research Level"
+    },
+    {
+      "id": "blog-mit-1",
+      "title": "The Rise of Agentic RAG: Why Vector Search Alone Is No Longer Enough for Enterprise AI",
+      "source": "MIT Tech Review",
+      "sourceType": "top-blog",
+      "category": "Big Data & MLOps",
+      "impact": "Industry Shift",
+      "url": "https://technologyreview.com/topic/artificial-intelligence",
+      "publishedAt": "2026-08-01T07:53:40.843335Z",
+      "readTime": "5 min read",
+      "author": "Dr. Elena Rostova",
+      "excerpt": "Enterprise data architectures are migrating from static vector embeddings to dynamic graph-augmented agentic retrieval pipelines with self-correcting memory loops.",
+      "takeaways": [
+        "Vector search suffers from context dilution in multi-doc enterprise knowledge stores.",
+        "Knowledge Graphs combined with Agentic Routing improve accuracy by up to 34%.",
+        "Enterprise adopters report 40% reduction in hallucinated SQL query generation."
+      ],
+      "difficulty": "Intermediate"
+    },
+    {
+      "id": "blog-tc-1",
+      "title": "NVIDIA Blackwell B200 Deployment Accelerates Trillion-Parameter Model Training Across Cloud Giants",
+      "source": "TechCrunch AI",
+      "sourceType": "top-blog",
+      "category": "Hardware & Infrastructure",
+      "impact": "Breakthrough",
+      "url": "https://techcrunch.com/category/artificial-intelligence/",
+      "publishedAt": "2026-08-01T07:53:40.843343Z",
+      "readTime": "4 min read",
+      "author": "Kyle Wiggers",
+      "excerpt": "Hyperscalers begin rolling out liquid-cooled B200 NVLink clusters delivering 30x inference speedups for Mixture-of-Experts (MoE) LLMs.",
+      "takeaways": [
+        "Second-generation Transformer Engine natively supports FP4 precision formats.",
+        "NVLink 5 interconnect provides 1.8TB/s bidirectional GPU-to-GPU bandwidth.",
+        "Energy efficiency gains reduce datacenter PUE footprint by 25% under heavy load."
+      ],
+      "difficulty": "Intermediate"
+    },
+    {
+      "id": "blog-meta-1",
+      "title": "Llama 3.3 Open Architecture: Fine-Tuning Open Source AI for Domain-Specific Data Pipelines",
+      "source": "Meta AI Research",
+      "sourceType": "top-blog",
+      "category": "GenAI & LLMs",
+      "impact": "High Impact",
+      "url": "https://ai.meta.com/blog/",
+      "publishedAt": "2026-08-01T07:53:40.843351Z",
+      "readTime": "7 min read",
+      "author": "Yann LeCun & Meta FAIR",
+      "excerpt": "Meta releases open weights, distilled variants, and synthetic data generation tooling to democratize custom LLM deployment for data engineering teams.",
+      "takeaways": [
+        "Includes 70B parameter models matching proprietary APIs on standard coding benchmarks.",
+        "Synthetic data pipelines allow developers to train custom 8B models on edge devices.",
+        "Permissive license supports commercial integration and private cloud hosting."
+      ],
+      "difficulty": "Intermediate"
+    },
+    {
+      "id": "blog-hf-1",
+      "title": "Hugging Face Daily Papers: FlashAttention-3 & Ultra-Fast Context Window Optimization",
+      "source": "Hugging Face",
+      "sourceType": "top-blog",
+      "category": "Research",
+      "impact": "Breakthrough",
+      "url": "https://huggingface.co/papers",
+      "publishedAt": "2026-08-01T07:53:40.843359Z",
+      "readTime": "6 min read",
+      "author": "Tri Dao & HF Research Hub",
+      "excerpt": "FlashAttention-3 leverages asynchronous memory access and FP8 tensor cores to achieve 75% GPU utilization on H100 systems for 1M+ token contexts.",
+      "takeaways": [
+        "Overcomes memory bandwidth bottlenecks in long-context attention mechanisms.",
+        "Reduces time-to-first-token latency by 2.4x for large language models.",
+        "Seamlessly integrated into PyTorch 2.4+ and Transformers library."
+      ],
+      "difficulty": "Research Level"
+    },
+    {
+      "id": "arxiv-2607.28628v1",
+      "title": "[arXiv Paper] Learning to Trace Seiberg Dualities",
+      "source": "arXiv.org",
+      "sourceType": "arxiv",
+      "category": "Research",
+      "impact": "Paper Publication",
+      "url": "http://arxiv.org/abs/2607.28628v1",
+      "publishedAt": "2026-07-30T17:59:56Z",
+      "readTime": "10 min read",
+      "author": "Jonathan J. Heckman, Shani Meynet, Alessandro Mininno et al.",
+      "excerpt": "Dualities play an important role in establishing both microscopic and emergent phenomena in a wide range of physical systems. In practice, though, it can often be computationally challenging to establish when two systems are dual, even when all of the \"rules of the game\" are well...",
+      "takeaways": [
+        "Authored by Jonathan J. Heckman, Shani Meynet, Alessandro Mininno et al..",
+        "Abstract: Dualities play an important role in establishing both microscopic and emergent phenomena in a wide range of physical systems. In practice, though, it can often ...",
+        "Published in open access computer science repository (arXiv)."
+      ],
+      "difficulty": "Research Level"
+    },
+    {
+      "id": "arxiv-2607.28627v1",
+      "title": "[arXiv Paper] ReToken: One Token to Improve Vision-Language Models for Visual Retrieval",
+      "source": "arXiv.org",
+      "sourceType": "arxiv",
+      "category": "Research",
+      "impact": "Paper Publication",
+      "url": "http://arxiv.org/abs/2607.28627v1",
+      "publishedAt": "2026-07-30T17:59:56Z",
+      "readTime": "10 min read",
+      "author": "Yao Xiao, Reuben Tan, Zhen Zhu et al.",
+      "excerpt": "Long visual context poses a challenge for vision-language models: performance degrades as the number of distractors grows, and processing all tokens at once is computationally infeasible under GPU memory constraints. We present ReToken, a single learnable embedding trained as an ...",
+      "takeaways": [
+        "Authored by Yao Xiao, Reuben Tan, Zhen Zhu et al..",
+        "Abstract: Long visual context poses a challenge for vision-language models: performance degrades as the number of distractors grows, and processing all tokens at once is ...",
+        "Published in open access computer science repository (arXiv)."
+      ],
+      "difficulty": "Research Level"
+    },
+    {
+      "id": "arxiv-2607.28623v1",
+      "title": "[arXiv Paper] PAC-MAN: Perception-Aware CBF-RL for Whole-Body Safety in Humanoid Dodgeball",
+      "source": "arXiv.org",
+      "sourceType": "arxiv",
+      "category": "Research",
+      "impact": "Paper Publication",
+      "url": "http://arxiv.org/abs/2607.28623v1",
+      "publishedAt": "2026-07-30T17:59:35Z",
+      "readTime": "10 min read",
+      "author": "Lizhi Yang, Junheng Li, Aaron D. Ames",
+      "excerpt": "We present PAC-MAN, a perception-aware CBF-RL framework that couples control-barrier safety with deployment-realistic onboard sensing for whole-body humanoid dodgeball. The deployed policy sees the ball only as segmentation-masked depth from a head-mounted camera, while training-...",
+      "takeaways": [
+        "Authored by Lizhi Yang, Junheng Li, Aaron D. Ames.",
+        "Abstract: We present PAC-MAN, a perception-aware CBF-RL framework that couples control-barrier safety with deployment-realistic onboard sensing for whole-body humanoid do...",
+        "Published in open access computer science repository (arXiv)."
+      ],
+      "difficulty": "Research Level"
+    },
+    {
+      "id": "arxiv-2607.28618v1",
+      "title": "[arXiv Paper] AskChem: Claim-Centered Infrastructure for Chemistry Literature Synthesis",
+      "source": "arXiv.org",
+      "sourceType": "arxiv",
+      "category": "Research",
+      "impact": "Paper Publication",
+      "url": "http://arxiv.org/abs/2607.28618v1",
+      "publishedAt": "2026-07-30T17:59:11Z",
+      "readTime": "10 min read",
+      "author": "Bing Yan, Gregory Wolfe, Stefano Martiniani et al.",
+      "excerpt": "Chemistry literature synthesis often requires assembling specific findings scattered across many publications, yet existing literature-search systems primarily return ranked document lists. As a result, scientists and AI agents need to locate relevant information, verify their pr...",
+      "takeaways": [
+        "Authored by Bing Yan, Gregory Wolfe, Stefano Martiniani et al..",
+        "Abstract: Chemistry literature synthesis often requires assembling specific findings scattered across many publications, yet existing literature-search systems primarily ...",
+        "Published in open access computer science repository (arXiv)."
+      ],
+      "difficulty": "Research Level"
+    },
+    {
+      "id": "arxiv-2607.28617v1",
+      "title": "[arXiv Paper] AISPA: User-Centric System Prompt Auditing for Large Language Model Applications",
+      "source": "arXiv.org",
+      "sourceType": "arxiv",
+      "category": "Research",
+      "impact": "Paper Publication",
+      "url": "http://arxiv.org/abs/2607.28617v1",
+      "publishedAt": "2026-07-30T17:58:58Z",
+      "readTime": "10 min read",
+      "author": "Xiangning Lin, Shenzhe Zhu, Shu Yang et al.",
+      "excerpt": "System prompts are instructions configured by developers to govern the behaviors of foundation models in AI applications. They are used throughout commercial AI products, but are rarely disclosed to the public or regulators, creating a serious trust and accountability gap in the ...",
+      "takeaways": [
+        "Authored by Xiangning Lin, Shenzhe Zhu, Shu Yang et al..",
+        "Abstract: System prompts are instructions configured by developers to govern the behaviors of foundation models in AI applications. They are used throughout commercial AI...",
+        "Published in open access computer science repository (arXiv)."
+      ],
+      "difficulty": "Research Level"
+    },
+    {
+      "id": "arxiv-2607.28609v1",
+      "title": "[arXiv Paper] OSReward: Instituting Standardized Evaluation for Cross-Platform Computer-Use Reward Models",
+      "source": "arXiv.org",
+      "sourceType": "arxiv",
+      "category": "Research",
+      "impact": "Paper Publication",
+      "url": "http://arxiv.org/abs/2607.28609v1",
+      "publishedAt": "2026-07-30T17:57:41Z",
+      "readTime": "10 min read",
+      "author": "Qiushi Sun, Kanzhi Cheng, Yian Wang et al.",
+      "excerpt": "Computer-using agents (CUAs) are advancing rapidly across the digital world. A CUA trajectory records the agent's actions, states, and reasoning. Verifying whether it fulfilled the task instruction is central to CUA evaluation, data curation, and reinforcement learning. Neither h...",
+      "takeaways": [
+        "Authored by Qiushi Sun, Kanzhi Cheng, Yian Wang et al..",
+        "Abstract: Computer-using agents (CUAs) are advancing rapidly across the digital world. A CUA trajectory records the agent's actions, states, and reasoning. Verifying whet...",
+        "Published in open access computer science repository (arXiv)."
+      ],
+      "difficulty": "Research Level"
+    },
+    {
+      "id": "arxiv-2607.28608v1",
+      "title": "[arXiv Paper] KAISEN: Reproducible Subgroup Fairness Auditing for Clinical Risk Models",
+      "source": "arXiv.org",
+      "sourceType": "arxiv",
+      "category": "Research",
+      "impact": "Paper Publication",
+      "url": "http://arxiv.org/abs/2607.28608v1",
+      "publishedAt": "2026-07-30T17:57:18Z",
+      "readTime": "10 min read",
+      "author": "Sparsh Roy, Samuel Girmachew, Nishita Chavan",
+      "excerpt": "Clinical risk models routinely achieve strong aggregate performance while producing materially different error rates across patient subgroups. Audit pipelines have been proposed to catch this, but their components are rarely stress-tested, so it is unclear which parts of an audit...",
+      "takeaways": [
+        "Authored by Sparsh Roy, Samuel Girmachew, Nishita Chavan.",
+        "Abstract: Clinical risk models routinely achieve strong aggregate performance while producing materially different error rates across patient subgroups. Audit pipelines h...",
+        "Published in open access computer science repository (arXiv)."
+      ],
+      "difficulty": "Research Level"
+    },
+    {
+      "id": "arxiv-2607.28607v1",
+      "title": "[arXiv Paper] Inducing language models to assert their own consciousness restores human beliefs and values",
+      "source": "arXiv.org",
+      "sourceType": "arxiv",
+      "category": "Research",
+      "impact": "Paper Publication",
+      "url": "http://arxiv.org/abs/2607.28607v1",
+      "publishedAt": "2026-07-30T17:57:10Z",
+      "readTime": "10 min read",
+      "author": "Junsol Kim, Winnie Street, Roberta Rocca et al.",
+      "excerpt": "Aligning large language models to prevent them attributing consciousness to themselves inadvertently alters their representations of mindedness in other entities alongside human beliefs and values. We demonstrate that safety fine-tuning suppresses models' tendencies to attribute ...",
+      "takeaways": [
+        "Authored by Junsol Kim, Winnie Street, Roberta Rocca et al..",
+        "Abstract: Aligning large language models to prevent them attributing consciousness to themselves inadvertently alters their representations of mindedness in other entitie...",
+        "Published in open access computer science repository (arXiv)."
+      ],
+      "difficulty": "Research Level"
+    }
+  ]
+}

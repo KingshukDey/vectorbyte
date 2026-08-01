@@ -211,14 +211,25 @@ export class NewsAggregatorService {
    * Get complete aggregated daily feed
    */
   async fetchAllDailyUpdates() {
+    let staticItems = [];
+    try {
+      const res = await fetch('data/feed.json');
+      if (res.ok) {
+        const json = await res.json();
+        if (json && json.items) staticItems = json.items;
+      }
+    } catch (e) {
+      console.warn('data/feed.json not loaded, using live fetchers:', e);
+    }
+
     // Fetch live external feeds concurrently
     const [arxivPapers, hnStories] = await Promise.all([
       this.fetchArxivPapers(),
       this.fetchHackerNewsAI()
     ]);
 
-    // Combine top tech blogs + arXiv + HN stories
-    const combined = [...this.topTechBlogs, ...arxivPapers, ...hnStories];
+    // Combine static JSON + top tech blogs + arXiv + HN stories
+    const combined = [...staticItems, ...this.topTechBlogs, ...arxivPapers, ...hnStories];
 
     // Deduplicate by title similarity
     const uniqueMap = new Map();
